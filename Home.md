@@ -6,5 +6,5 @@ These are my notes on developing an application which is distributed across a Be
 
 * Code stored on Github
 * Development machine 1 
-* macmini
+** macmini
 
