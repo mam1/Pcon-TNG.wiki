@@ -1,3 +1,3 @@
--development environment
-+cross compile
-*hardware
+# -development environment
+## +cross compile
+**-hardware**
