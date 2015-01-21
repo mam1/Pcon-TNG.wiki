@@ -22,3 +22,5 @@ I am using two developemt machines to cross compile the code for the micro proce
 <img src="http://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg" align="left" height="200" width="100" /a>
 
 ![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg =100x20)
+
+![UPS](hardware_overview/power.jpg?raw=true)
