@@ -15,4 +15,7 @@ I am using two developemt machines to cross compile the code for the micro proce
 
 ![](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)
 
-<a href="url"><img src="http://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg" align="left" height="48" width="48" ></a>
+![image](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)
+
+
+<a href="url"><img src="http://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg" align="left" height="200" width="100" ></a>
