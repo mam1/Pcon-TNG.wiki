@@ -4,16 +4,23 @@ These are my notes on developing a multi chanel programmable controller applicat
 
 ###Development Environment
 
-I want to be able to share data structures and possibly some code between the C3 and the Bone.  Since there are GCC cross compiles available for both platforms that would seen to make C the opivious choice for a language.  The Bone comes with Debian installed and the C3 does not have an OS it is pretty much bare metal.
+I want to be able to share data structures and possibly some code between the C3 and the Bone.  Since there are GCC cross compiles available for both platforms that would seen to make C the opivious choice for a language.  The C3 does not have an OS it is pretty much bare metal. The Bone comes with Debian (Wheezy) installed.
 
-I am using two developemt machines to cross compile the code for the micro processors.
+I work on this project from two locations.  At one site I have a MacMini running Linux Mint 17.1 and at the other I have have an iMac running OS X 10.10.1.  
+
+#####OS X
+When cross compiling for the Bone on OS X I am using "arm-willtm-linux-gnueabi.dmg".  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
+
+
+I am using rsync to move the copies of the development directories to the Bone.  
 
 * Code stored on Github
 * Development machine 1 
 ** Mac mini
 
+###Hardware
+
+
 ###UPS
 
-![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg? width=800)
-
-![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg?raw=true)
+![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)
