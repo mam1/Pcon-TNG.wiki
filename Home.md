@@ -6,7 +6,7 @@ These are my notes on developing a multi chanel programmable controller applicat
 
 I want to be able to share data structures and possibly some code between the C3 and the Bone.  Since there are GCC cross compiles available for both platforms that would seem to make C the opivious choice for a language.  The C3 does not have an OS, it is pretty much bare metal. The Bone comes with Debian (Wheezy) installed.
 
-I work on this project from two locations.  At one site I have a MacMini running Linux Mint 17.1 and at the other I have have an iMac running OS X 10.10.1.  I access the Bone, from either site, using SSH.  The C3 is physicaly connected (USB) to the Linux machine.
+I work on this project from two locations.  At one site I have a MacMini running Linux Mint 17.1 and at the other I have have an iMac running OS X 10.10.1.  I can access the Bone, from either site, using SSH.  The C3 is physicaly connected (USB) to the Linux machine.
 
 #####OS X
 When cross compiling for the Bone on OS X I am using "arm-willtm-linux-gnueabi.dmg".  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
