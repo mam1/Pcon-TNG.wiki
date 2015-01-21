@@ -1,4 +1,4 @@
-![screwed up again](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)###Welcome to the Pcon-TNG wiki!
+###Welcome to the Pcon-TNG wiki!
 
 These are my notes on developing a multi chanel programmable controller application which is distributed across a BeagleBone Black and a Parallax C3.  The BeagleBone handles the user interface and the C3 deals with interactng with the physical devices.  
 
@@ -20,3 +20,5 @@ I am using two developemt machines to cross compile the code for the micro proce
 <a href="url"><img src="http://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg" align="left" height="200" width="100" ></a>
 
 <img src="http://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg" align="left" height="200" width="100" /a>
+
+![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg =100x20)
