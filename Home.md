@@ -4,7 +4,7 @@ These are my notes on developing a multi chanel programmable controller applicat
 
 ###Development Environment
 
-I want to be able to share data structures and possibly some code between the C3 and the Bone.  Since there are GCC cross compiles available for both platforms that would seem to make C the opivious choice for a language.  The C3 does not have an OS it is pretty much bare metal. The Bone comes with Debian (Wheezy) installed.
+I want to be able to share data structures and possibly some code between the C3 and the Bone.  Since there are GCC cross compiles available for both platforms that would seem to make C the opivious choice for a language.  The C3 does not have an OS, it is pretty much bare metal. The Bone comes with Debian (Wheezy) installed.
 
 I work on this project from two locations.  At one site I have a MacMini running Linux Mint 17.1 and at the other I have have an iMac running OS X 10.10.1.  
 
