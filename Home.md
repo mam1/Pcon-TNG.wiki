@@ -13,4 +13,4 @@ I am using two developemt machines to cross compile the code for the micro proce
 ** macmini
 ###UPS
 
-![](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)
+![](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg | height = 100px)
