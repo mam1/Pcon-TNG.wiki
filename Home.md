@@ -1,4 +1,4 @@
-###Welcome to the Pcon-TNG wiki!
+![screwed up again](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)###Welcome to the Pcon-TNG wiki!
 
 These are my notes on developing a multi chanel programmable controller application which is distributed across a BeagleBone Black and a Parallax C3.  The BeagleBone handles the user interface and the C3 deals with interactng with the physical devices.  
 
