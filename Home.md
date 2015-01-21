@@ -10,9 +10,10 @@ I am using two developemt machines to cross compile the code for the micro proce
 
 * Code stored on Github
 * Development machine 1 
-** macmini
+** Mac mini
+
 ###UPS
 
-![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg)
+![UPS](https://github.com/mam1/Pcon-TNG/blob/dev-serial/hardware_overview/power.jpg?width=600)
 
 ![UPS](hardware_overview/power.jpg?raw=true)
