@@ -31,12 +31,16 @@ Tx P9_24  ----------> Rx 1
 
 Rx P9_26  <---------- Tx 0
 
-######Serial connection between C3 and DIOB
-C3    DIOB (serial)
+####Serial connection between C3 and DIOB
+######C3 ------------------ DIOB (serial)
 pin 4  DATA_RLY
+
 pin 5  SCLK_IN
+
 pin 5  SCLK_RLY
+
 pin 6  LOAD_IN
+
 pin 7  LAT_RLY
 
 
