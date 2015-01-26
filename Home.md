@@ -9,7 +9,7 @@ I want to be able to share data structures and possibly some code between the C3
 I work on this project from two locations.  At one site I have a MacMini running Linux Mint 17.1 and at the other I have have an iMac running OS X 10.10.1.  There is a clone of this directory on both machines.  The Bone is connected to my network.  I can access it from either site using ssh.  I use rsync to move the binaries from the development machines to the Bone.  The C3 is physically connected (USB) to the Linux machine.  Currently I need to be on the Linux machine to load the C3.  I need to figure out how to load the C3 from the Bone.  The Pcon-BBB directory holds the Bone code and Pcon-C3 holds the C3 code.  My Makefiles check the OS and do the appropriate things, allowing me to build from either site.
 
 #####OS X
-When cross compiling for the Bone on OS X I am using "arm-willtm-linux-gnueabi.dmg".  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
+When cross compiling for the Bone on OS X I am using a tool chain i got from http://will-tm.com/cross-compiling-mac-os-x-mavericks.  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
 
 #####Linux
 I tried installing installing a cross compile tool chain using the Mint software manager and experienced a lot of problems.  After spending a lot of time dealing with missing files I gave up and installed the xxxx tool chain and it worked on the first try.
