@@ -12,12 +12,7 @@ I work on this project from two locations.  At one site I have a MacMini running
 When cross compiling for the Bone on OS X I am using "arm-willtm-linux-gnueabi.dmg".  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
 
 #####Linux
-
-I am using rsync to move the copies of the development directories to the Bone.  
-
-* Code stored on Github
-* Development machine 1 
-** Mac mini
+I tried installing installing a cross compile tool chain using the Mint software manager and experienced a lot of problems.  After spending a lot of time dealing with missing files I gave up and installed the xxxx tool chain and it worked on the first try.
 
 ###Hardware
 
