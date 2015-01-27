@@ -20,7 +20,7 @@ I tried installing installing a cross compile tool chain using the Mint software
   
 ![hardware layout](state_diagrams/hardware.jpg?raw=true)
 
-
+####i2c connection between the C3 and DS3231 real time clock module 
 A DS3231 real time clock module is connected to the C3's i2c bus (pins 28,29) to provide a time reference. The DS3231 module, headers and terminals for the external connections are mounted on an additional board connected to the C3. 
 
 ####Serial connection between the C3 and BeagleBone 
@@ -33,15 +33,15 @@ Rx P9_26  <---------- Tx 0
 
 ####Serial connection between C3 and DIOB
 ######C3 ------------------ DIOB (serial)
-pin 4  DATA_RLY
+pin 4 ..................... DATA_RLY
 
-pin 5  SCLK_IN
+pin 5 ..................... SCLK_IN
 
-pin 5  SCLK_RLY
+pin 5 ..................... SCLK_RLY
 
-pin 6  LOAD_IN
+pin 6 ..................... LOAD_IN
 
-pin 7  LAT_RLY
+pin 7 ..................... LAT_RLY
 
 
 
