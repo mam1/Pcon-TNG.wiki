@@ -10,10 +10,12 @@ I work on this project from two locations.  At one site I have a MacMini running
 
 #####OS X
 #######C3
-I tried to build propgcc.  I put a little effort into it before I gave up and downloaded the OS X version of SimpleIDE which installed the propgcc binaries. 
+I tried to build propgcc.  I put a little effort into it before I gave up and downloaded the OS X version of SimpleIDE which installed the propgcc binaries. SimpleIDE worked with no tweaking.  SimpleIDE is somewhere between Eclipse and Sublime Text. It is aimed a specific platform which does not make it work well for my application.  I have used Eclipse for J2EE development but it seemed to be to heavy for this project.  I decided to go with Sublime Text, which meant I needed to learn a little about make files.
 ########BBB
 When cross compiling for the Bone on OS X I am using a tool chain i got from http://will-tm.com/cross-compiling-mac-os-x-mavericks.  The only thing I needed to do was to create a case sensitive partition before copying the files from the mounted the .dmg file. 
 #####Linux
+######C3
+Even after installing the "correct" version of No luck building propgcc, although it did get much further.
 I tried installing installing a cross compile tool chain using the Mint software manager and experienced a lot of problems.  After spending a lot of time dealing with missing files I gave up and installed the xxxx tool chain and it worked on the first try.
 
 ###Hardware
